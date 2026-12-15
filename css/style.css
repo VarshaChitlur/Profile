@@ -471,3 +471,16 @@ body.has-custom-bg::after {
 @media (max-width: 560px) { .goals-grid.single .cert-list { grid-template-columns: 1fr; } }
 
 .hero-org { color: var(--muted); }
+
+.cert-col { display: grid; gap: 14px; }
+.sub-head { margin: 22px 0 0; font-size: 1rem; }
+.cert-list.towards .cert { border-style: dashed; }
+.cert-list.towards .cert h4::after {
+  content: "In progress"; display: inline-block; margin-left: 10px; vertical-align: 2px;
+  font-family: var(--mono); font-size: .68rem; font-weight: 600; letter-spacing: .04em;
+  padding: 3px 8px; border-radius: 999px; color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+.goals-grid.single .cert-list.towards { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 960px) { .goals-grid.single .cert-list.towards { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .goals-grid.single .cert-list.towards { grid-template-columns: 1fr; } }

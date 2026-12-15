@@ -144,12 +144,15 @@
   }
 
   /* Certifications + goals */
-  const certs = list(P.certifications), goals = list(P.goals);
-  if (certs.length || goals.length) {
-    html += add('goals', 'Certifications', certs.length ? 'Certifications' : 'Goals', `
-      <div class="goals-grid${certs.length && goals.length ? '' : ' single'}">
-        ${certs.length ? `<div class="cert-list">${certs.map(c => `
-          <div class="cert card reveal"><span class="goal-icon">${esc(c.icon)}</span><div><h4>${esc(c.name)}</h4>${c.issuer ? `<p>${esc(c.issuer)}</p>` : ''}</div></div>`).join('')}
+  const certs = list(P.certifications), goals = list(P.goals), towards = list(P.workingTowards);
+  const certCard = c => `
+          <div class="cert card reveal"><span class="goal-icon">${esc(c.icon)}</span><div><h4>${esc(c.name)}</h4>${c.issuer ? `<p>${esc(c.issuer)}</p>` : ''}</div></div>`;
+  if (certs.length || goals.length || towards.length) {
+    html += add('goals', 'Certifications', certs.length || towards.length ? 'Certifications' : 'Goals', `
+      <div class="goals-grid${(certs.length || towards.length) && goals.length ? '' : ' single'}">
+        ${certs.length || towards.length ? `<div class="cert-col">
+          ${certs.length ? `<div class="cert-list">${certs.map(certCard).join('')}</div>` : ''}
+          ${towards.length ? `<h3 class="sub-head reveal"><span class="tl-when">Working towards</span></h3><div class="cert-list towards">${towards.map(certCard).join('')}</div>` : ''}
         </div>` : ''}
         ${goals.length ? `<div class="goal-col">${goals.map(g => {
           const pct = Math.max(0, Math.min(100, +g.progress || 0));

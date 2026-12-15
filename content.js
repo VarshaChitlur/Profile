@@ -141,7 +141,13 @@ window.PROFILE = {
     { icon: "🛡️", name: "ISO 27001 Lead Auditor", issuer: "BSI" },
     { icon: "🏭", name: "Cybersecurity for Safe, Reliable, Secure Industrial Control Systems (ICS)", issuer: "Fortinet" },
     { icon: "⚙️", name: "ITIL V4 Foundation", issuer: "PeopleCert" },
+  ],
+
+  /* Certifications you are working towards (shown under "Working towards").
+     Move an item up to certifications when you complete it. */
+  workingTowards: [
     { icon: "💻", name: "Claude Code 101 · Building with Claude API", issuer: "" },
+    { icon: "🔐", name: "CompTIA SecAI+", issuer: "CompTIA" },
   ],
 
   /* Goals you are working towards (shown next to certifications). Example:
