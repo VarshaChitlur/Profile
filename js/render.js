@@ -111,7 +111,10 @@
             ${p.summary ? `<p>${fmt(p.summary)}</p>` : ''}
             ${list(p.points).length ? `<ul class="feature-list">${list(p.points).map(x => `<li>${fmt(x)}</li>`).join('')}</ul>` : ''}
             <div class="tags">${list(p.tags).map(t => `<span>${esc(t)}</span>`).join('')}</div>
-            ${url(p.link) ? `<a class="project-link" href="${url(p.link)}" target="_blank" rel="noopener">View project ↗</a>` : ''}
+            <div class="project-links">
+              ${url(p.github) ? `<a class="project-link" href="${url(p.github)}" target="_blank" rel="noopener">GitHub repository ↗</a>` : ('github' in p ? `<span class="project-link pending">GitHub repository coming soon</span>` : '')}
+              ${url(p.link) ? `<a class="project-link" href="${url(p.link)}" target="_blank" rel="noopener">View project ↗</a>` : ''}
+            </div>
           </div>
         </article>`).join('')}
       </div>`);

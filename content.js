@@ -33,19 +33,19 @@ window.PROFILE = {
   currentOrganisation: "DHCW – NHS Wales",
 
   /* Short text under your name */
-  intro: "Security & Assurance professional with over 4 years of experience in IT infrastructure operations and governance. Passionate about **compliance with AI safety** in sensitive operational environments.",
+  intro: "Security and assurance professional with over 4 years of experience in security design, governance and cyber assurance, with a focus on **secure and responsible AI** in healthcare and other critical environments.",
 
   /* Small floating labels around your photo (up to 3) */
-  badges: ["TOGAF EA Practitioner", "🛡️ ISO 27001 Lead Auditor", "🤖 ISO 42001 Lead Implementer"],
+  badges: ["TOGAF EA Practitioner", "ISO 27001 Lead Auditor", "ISO 42001 Lead Implementer"],
 
   /* Words that scroll across the strip below the top section */
   ticker: ["Security Design", "Assurance", "Cloud Transition", "Supply Chain Security", "AI Safety", "ISO 27001", "ISO 42001", "CAF", "ORAN & 5G"],
 
   /* ---------- About ---------- */
-  aboutLead: "Security & Assurance professional with over **4 years** of experience in IT infrastructure operations, security governance and cyber assurance. Passionate about building for the communities that need it most, and interested in volunteering with mission-driven organisations.",
+  aboutLead: "Security and assurance professional with over **4 years** of experience in IT infrastructure operations, security governance and cyber assurance. Passionate about building for the communities that need it most, and interested in volunteering with mission-driven organisations.",
   /* Short paragraphs shown under the headline */
   about: [
-    "Currently serving as Security Specialist (Design) at Digital Health and Care Wales (DHCW), ensuring that healthcare systems are securely designed, assessed, commissioned and operated throughout their lifecycle.",
+    "Security Specialist (Design) at Digital Health and Care Wales (DHCW), ensuring that healthcare systems are securely designed, assessed, commissioned and operated throughout their lifecycle.",
   ],
   /* Bullet points shown after the paragraphs (one line each; remove any you don't want) */
   aboutPoints: [
@@ -62,8 +62,8 @@ window.PROFILE = {
   /* Big numbers that count up */
   stats: [
     { number: 50, suffix: "+", label: "services in the Cloud Transition Program" },
-    { number: 1000, suffix: "+", label: "servers onto Azure and GCP" },
-    { number: 10, suffix: "+", label: "hackathons, won 3+" },
+    { number: 1000, suffix: "+", label: "servers migrating to Azure and GCP" },
+    { number: 10, suffix: "+", label: "hackathons entered, 3+ won" },
     { number: 2500, suffix: "+", label: "classes taught to international students" },
   ],
 
@@ -97,7 +97,7 @@ window.PROFILE = {
     },
     {
       title: "Mentor & Educator",
-      organisation: "Whitehat Education Technology Pvt LTD",
+      organisation: "Whitehat Education Technology Pvt Ltd",
       when: "April 2020 – September 2021 · Mumbai, India",
       points: [
         "Taught **2500+ classes** to international students and supervised **120+ students** in web and app development.",
@@ -109,20 +109,23 @@ window.PROFILE = {
   /* ---------- Projects ----------
    * Empty list = section hidden. Each project looks like:
    * { event: "", date: "", title: "", summary: "", points: [""], tags: [""],
-   *   link: "https://…", picture: "agents" | "mood" | "" }            */
+   *   github: "https://github.com/…", link: "https://…", picture: "agents" | "mood" | "" }
+   * Leave github "" to show "GitHub repository coming soon".            */
   projectsIntro: "",
   projects: [
-    { event: "🏆 Hackathon winner", title: "AssemblyAI Hackathon", summary: "", points: [], tags: [], link: "", picture: "" },
-    { event: "🎮 Game jam", title: "Unity Clinical Game Jam", summary: "", points: [], tags: [], link: "", picture: "" },
+    { event: "🏆 Hackathon winner", title: "AssemblyAI Hackathon", summary: "", points: [], tags: [],
+      github: "" /* paste the GitHub repo link here, e.g. "https://github.com/VarshaChitlur/repo-name" */, link: "", picture: "" },
+    { event: "🏆 Game jam winner", title: "Unity: Clinical Game Jam", summary: "", points: [], tags: [],
+      github: "" /* paste the GitHub repo link here */, link: "", picture: "" },
   ],
 
   /* ---------- Skills & tools ---------- */
   skills: [
-    { icon: "⭐", title: "Top Skills", items: ["Information Security", "Network Security", "Full-Stack Development"] },
-    { icon: "📋", title: "Compliance, Governance Frameworks", items: ["NIST", "ITIL", "ISO 27001", "ISO 42001", "DEF STAN 05-138"] },
-    { icon: "🛡️", title: "Cybersecurity operations", items: ["Patch management", "Threat detection", "Incident response", "Risk assessments", "Mitigation strategies"] },
-    { icon: "🔍", title: "Vulnerability Management & Tools", items: ["Nessus", "Qualys", "OpenVAS", "Splunk", "Wireshark", "Burp Suite", "Nmap", "Metasploit"] },
-    { icon: "☁️", title: "Cloud & Network Infrastructure", items: ["AWS", "Azure", "Cisco", "Juniper", "FS", "Linux", "Windows", "TCP/IP", "VPNs", "DNS"] },
+    { icon: "⭐", title: "Core skills", items: ["Information Security", "Network Security", "Full-Stack Development"] },
+    { icon: "📋", title: "Governance and compliance", items: ["NIST", "ITIL", "ISO 27001", "ISO 42001", "DEF STAN 05-138"] },
+    { icon: "🛡️", title: "Security operations", items: ["Patch management", "Threat detection", "Incident response", "Risk assessments", "Mitigation strategies"] },
+    { icon: "🔍", title: "Vulnerability management tools", items: ["Nessus", "Qualys", "OpenVAS", "Splunk", "Wireshark", "Burp Suite", "Nmap", "Metasploit"] },
+    { icon: "☁️", title: "Cloud and network infrastructure", items: ["AWS", "Azure", "Cisco", "Juniper", "FS", "Linux", "Windows", "TCP/IP", "VPNs", "DNS"] },
     { icon: "⚙️", title: "Programming", items: ["Python", "C/C++", "C#", "HTML", "CSS", "JavaScript", "PHP"] },
   ],
 
@@ -133,14 +136,14 @@ window.PROFILE = {
       school: "University of Derby",
       when: "September 2021 – October 2022 · UK",
       points: [
-        "Modules: **IoT (1st)**, Auditing principles (Distinction), Digital forensics (1st)",
-        "Dissertation: **Designed and tested a framework for Forensic Analysis on IoT devices like a Smart Watch (Distinction)**",
+        "Key modules: IoT (First), Auditing Principles (Distinction), Digital Forensics (First)",
+        "Dissertation (Distinction): designed and tested a forensic analysis framework for IoT devices such as smartwatches",
       ],
     },
     {
-      degree: "Pre masters, Cybersecurity",
+      degree: "Pre-Master's in Cyber Security",
       school: "Kings Cornerstone International College",
-      when: "January 2020 – August 2020",
+      when: "January 2020 – August 2020 · UK",
       points: [],
     },
     {
@@ -148,8 +151,8 @@ window.PROFILE = {
       school: "Indian Academy Group of Institutions (IADC-A), Bangalore",
       when: "2016 – 2019 · India",
       points: [
-        "Modules: **Electronics (Distinction)**, Mathematics (1st) & Computer Science (Distinction)",
-        "**Microcontroller-based voting machine, digital complaint management system for a startup**",
+        "Key modules: Electronics (Distinction), Mathematics (First), Computer Science (Distinction)",
+        "Projects: microcontroller-based voting machine; digital complaint management system for a start-up",
       ],
     },
   ],
@@ -159,18 +162,18 @@ window.PROFILE = {
     { icon: "🏅", name: "TOGAF Enterprise Architect Practitioner", issuer: "The Open Group" },
     { icon: "🤖", name: "ISO 42001 Lead Implementer", issuer: "BSI" },
     { icon: "🛡️", name: "ISO 27001 Lead Auditor", issuer: "BSI" },
-    { icon: "🏭", name: "Cybersecurity for Safe, Reliable, Secure Industrial Control Systems (ICS)", issuer: "Fortinet" },
+    { icon: "🏭", name: "Cybersecurity for Industrial Control Systems (ICS)", issuer: "Fortinet" },
     { icon: "⚙️", name: "ITIL V4 Foundation", issuer: "PeopleCert" },
-    { icon: "📘", name: "ISO/IEC 27001:2022. Information Security Management System", issuer: "" },
-    { icon: "🔐", name: "ISC2 Systems Security Certified Practitioner (Prep)", issuer: "ISC2" },
+    { icon: "📘", name: "ISO/IEC 27001:2022 Information Security Management Systems", issuer: "" },
+    { icon: "🔐", name: "Systems Security Certified Practitioner (SSCP) Preparation", issuer: "ISC2" },
     { icon: "🔎", name: "Digital Forensics Concepts", issuer: "" },
-    { icon: "🌐", name: "Introduction to Computer Networking - 2 Hour Crash Course", issuer: "" },
+    { icon: "🌐", name: "Introduction to Computer Networking", issuer: "" },
   ],
 
   /* Certifications you are working towards (shown under "Working towards").
      Move an item up to certifications when you complete it. */
   workingTowards: [
-    { icon: "💻", name: "Claude Code 101 · Building with Claude API", issuer: "" },
+    { icon: "💻", name: "Claude Code 101 and Building with the Claude API", issuer: "" },
     { icon: "🔐", name: "CompTIA SecAI+", issuer: "CompTIA" },
   ],
 
@@ -181,11 +184,11 @@ window.PROFILE = {
 
   /* ---------- Beyond work ---------- */
   extracurricular: [
-    "Competed in 10+ hackathons across cyber, gaming, law, tech. Won 3+, Mentored 2+ events.",
-    "Class Representative – Led campus tours of (15+) and facilitated cohort integration to Uni.",
-    "National Cadet Corps – Contingent leader for 20+ camps",
-    "NGO Volunteer – Assisted in multiple events and fundraising",
-    "Carnatic (Indian Classical Music) singer – Performed in multiple shows",
+    "Competed in 10+ hackathons across cyber security, gaming, law and technology; won 3+ and mentored at 2+ events.",
+    "Class Representative: led 15+ campus tours and supported new students joining the university.",
+    "National Cadet Corps: contingent leader for 20+ camps.",
+    "NGO volunteer: supported events and fundraising.",
+    "Carnatic (Indian classical) vocalist: performed in multiple concerts.",
   ],
 
   /* level is the word shown; percent is how full the bar is */
@@ -199,5 +202,5 @@ window.PROFILE = {
 
   /* ---------- Contact ---------- */
   contactTitle: "Get in touch",
-  contactNote: "London, UK · References Available on Request",
+  contactNote: "London, UK · References available on request",
 };
