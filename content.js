@@ -77,7 +77,7 @@ window.PROFILE = {
         "Lead the security review and approval of national digital health services across Wales, chairing **2 NHS assurance groups**.",
         "Help move **50+ services** safely to the cloud as part of a national transformation programme.",
         "Check that suppliers meet security standards before contracts are signed, and set clear security requirements for new purchases.",
-        "Create practical guides and tools that make security checks simpler and more consistent, improving team **productivity by 40%**.",
+        "Create practical guides and tools that make security checks simpler and more consistent, improving team productivity.",
         "Act as a trusted security advisor to project teams, suppliers and all **7 Health Boards** in Wales.",
       ],
     },
