@@ -98,8 +98,10 @@ window.PROFILE = {
       organisation: "Whitehat Education Technology Pvt Ltd",
       when: "April 2020 – September 2021 · Mumbai, India",
       points: [
-        "Taught **2500+ classes** to international students and mentored **120+ students** in web and app development.",
-        "Organised and judged hackathons, mentoring 10+ teachers to encourage innovation in education.",
+        "Organised **cyber range designs** for training globally, and judged some hackathon events.",
+        "Supervised 120+ students on Web & App development, impacting learning outcomes.",
+        "Taught over 2500 classes for international students and collaborated with teachers to make it **multilingual**.",
+        "Organized and judged a Hackathon event, mentoring 10+ teachers to promote innovation in education.",
       ],
     },
   ],
