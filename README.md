@@ -57,3 +57,7 @@ The site appears at `https://varshachitlur.github.io/Profile/`.
 ### Custom background (e.g. from Canva)
 
 Export a design as `assets/bg.jpg` and add `class="has-custom-bg"` to the `<body>` tag in `index.html`.
+
+### After editing
+
+When you change `content.js`, `js/` or `css/` files, also bump the `?v=` number on their links in `index.html` (any new number, e.g. today's date). This makes browsers load the new version straight away instead of a cached copy.
