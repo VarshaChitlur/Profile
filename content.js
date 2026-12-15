@@ -42,7 +42,7 @@ window.PROFILE = {
   ticker: ["Security Design", "Assurance", "Cloud Transition", "Supply Chain Security", "AI Safety", "ISO 27001", "ISO 42001", "CAF", "ORAN & 5G"],
 
   /* ---------- About ---------- */
-  aboutLead: "Security & Assurance professional with over **4 years** of experience in IT infrastructure operations, security governance and cyber assurance.",
+  aboutLead: "Security & Assurance professional with over **4 years** of experience in IT infrastructure operations, security governance and cyber assurance. Passionate about building for the communities that need it most, and interested in volunteering with mission-driven organisations.",
   /* Short paragraphs shown under the headline */
   about: [
     "Currently serving as Security Specialist (Design) at Digital Health and Care Wales (DHCW), ensuring that healthcare systems are securely designed, assessed, commissioned and operated throughout their lifecycle.",
