@@ -87,7 +87,6 @@ window.PROFILE = {
       when: "November 2022 – October 2025 · Blackburn, UK",
       points: [
         "Helped build and secure next-generation 5G networks for a government-funded research programme.",
-        "Led security and compliance audits against recognised industry standards, cutting manual checks by **45%**.",
         "Developed monitoring tools to spot unusual activity and protect sensitive data.",
         "Ran workshops on cyber security, AI and emerging technology for schools, colleges and local councils.",
         "Trained first aider and fire marshal, supporting staff wellbeing and safety.",
