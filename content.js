@@ -99,38 +99,11 @@ window.PROFILE = {
   ],
 
   /* ---------- Projects ----------
-   * picture: "agents", "mood" or "" (a simple gradient)            */
-  projectsIntro: "Competed in 10+ hackathons across cyber, gaming, law, tech. Won 3+, Mentored 2+ events.",
-  projects: [
-    {
-      event: "Emed Hackathon",
-      date: "July 2026",
-      title: "Chronic-care platform",
-      summary: "A chronic-care web platform with multi-agent AI and strict RBAC for four roles: Patient, Clinician, Medical Coder, Admin.",
-      points: [
-        "Patients use an iPhone or web app for regular and urgent check-ins (text/voice/video/image).",
-        "Clinicians use a web portal to see AI summaries, triage labels (High/Medium/Low), and edit care plans.",
-        "AI agents must never make final clinical decisions; clinicians and coders always approve.",
-      ],
-      tags: ["Multi-agent AI", "RBAC", "Coach Agent", "Triage Agent", "Scribe/Coder Agent"],
-      link: "",
-      picture: "agents",
-    },
-    {
-      event: "VIBEHACK",
-      date: "June 2026",
-      title: "Mind My Way",
-      summary: "A demonstrator for a mobile app to help people who might be facing mental health conditions in the UK.",
-      points: [
-        "People struggle to get appointments, sometimes waiting times are over 1 year.",
-        "The application provides option for daily journaling (to record parameters like sleep cycle, energy level, etc. and major emotional triggers throughout the day).",
-        "The summarised notes are generated for a clinician who can access the summary of all the information collected from the user in the form of a report and recommend questionnaire if required.",
-      ],
-      tags: ["Claude API", "Daily journaling", "Clinician report", "Data privacy"],
-      link: "",
-      picture: "mood",
-    },
-  ],
+   * Empty list = section hidden. Each project looks like:
+   * { event: "", date: "", title: "", summary: "", points: [""], tags: [""],
+   *   link: "https://…", picture: "agents" | "mood" | "" }            */
+  projectsIntro: "",
+  projects: [],
 
   /* ---------- Skills & tools ---------- */
   skills: [
@@ -173,20 +146,10 @@ window.PROFILE = {
     { icon: "💻", name: "Claude Code 101 · Building with Claude API", issuer: "" },
   ],
 
-  /* Goals you are working towards. progress is 0–100.
-     Milestones with done: true are highlighted. */
-  goals: [
-    {
-      title: "PMP Certification",
-      text: "To earn a professional certification (PMP) within the next six months.",
-      progress: 20,
-      milestones: [
-        { text: "Complete exam prep course", done: true },
-        { text: "Take practice exams", done: false },
-        { text: "Schedule the exam", done: false },
-      ],
-    },
-  ],
+  /* Goals you are working towards (shown next to certifications). Example:
+     { title: "PMP Certification", text: "…", progress: 20,
+       milestones: [ { text: "Complete exam prep course", done: true } ] } */
+  goals: [],
 
   /* ---------- Beyond work ---------- */
   extracurricular: [

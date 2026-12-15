@@ -19,7 +19,7 @@ On github.com:
 | Remove one | Delete its `{ ... }` block and the comma after it |
 | Hide a whole section | Make its list empty: `projects: [],` |
 | Bold / italic | `**bold**`, `*italic*` |
-| Update PMP progress | Change `progress: 20` and set milestones to `done: true` |
+| Add a goal or project | Follow the example in the comment above `goals` / `projects` |
 | Change the photo | Replace `assets/varsha.jpg` (square image works best) |
 
 If the page goes blank after an edit, a comma, quote or bracket is usually missing in `content.js`.

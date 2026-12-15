@@ -466,3 +466,6 @@ body.has-custom-bg::after {
   .tl-dot { left: -34px; width: 22px; height: 22px; }
   .tl-card, .edu, .beyond, .skill-group, .pmp { padding: 22px 20px; }
 }
+.goals-grid.single .cert-list { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 960px) { .goals-grid.single .cert-list { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .goals-grid.single .cert-list { grid-template-columns: 1fr; } }
