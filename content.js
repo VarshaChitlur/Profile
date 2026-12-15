@@ -140,14 +140,17 @@ window.PROFILE = {
   ],
 
   /* ---------- Skills & tools ---------- */
-  skills: [
-    { icon: "⭐", title: "Core skills", items: ["Information Security", "Network Security", "Full-Stack Development"] },
-    { icon: "📋", title: "Governance and compliance", items: ["NIST", "ITIL", "ISO 27001", "ISO 42001", "DEF STAN 05-138"] },
-    { icon: "🛡️", title: "Security operations", items: ["Patch management", "Threat detection", "Incident response", "Risk assessments", "Mitigation strategies"] },
-    { icon: "🔍", title: "Vulnerability management tools", items: ["Nessus", "Qualys", "OpenVAS", "Splunk", "Wireshark", "Burp Suite", "Nmap", "Metasploit"] },
-    { icon: "☁️", title: "Cloud and network infrastructure", items: ["AWS", "Azure", "Cisco", "Juniper", "FS", "Linux", "Windows", "TCP/IP", "VPNs", "DNS"] },
-    { icon: "⚙️", title: "Programming", items: ["Python", "C/C++", "C#", "HTML", "CSS", "JavaScript", "PHP"] },
-  ],
+  /* Section removed from the site. To bring it back, replace [] with the list below.
+     [
+     { icon: "⭐", title: "Core skills", items: ["Information Security", "Network Security", "Full-Stack Development"] },
+     { icon: "📋", title: "Governance and compliance", items: ["NIST", "ITIL", "ISO 27001", "ISO 42001", "DEF STAN 05-138"] },
+     { icon: "🛡️", title: "Security operations", items: ["Patch management", "Threat detection", "Incident response", "Risk assessments", "Mitigation strategies"] },
+     { icon: "🔍", title: "Vulnerability management tools", items: ["Nessus", "Qualys", "OpenVAS", "Splunk", "Wireshark", "Burp Suite", "Nmap", "Metasploit"] },
+     { icon: "☁️", title: "Cloud and network infrastructure", items: ["AWS", "Azure", "Cisco", "Juniper", "FS", "Linux", "Windows", "TCP/IP", "VPNs", "DNS"] },
+     { icon: "⚙️", title: "Programming", items: ["Python", "C/C++", "C#", "HTML", "CSS", "JavaScript", "PHP"] },
+     ]                                                                          */
+  skills: [],
+
 
   /* ---------- Education ---------- */
   education: [
