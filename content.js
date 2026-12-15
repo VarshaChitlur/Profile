@@ -36,7 +36,7 @@ window.PROFILE = {
   intro: "Security & Assurance professional with over 4 years of experience in IT infrastructure operations and governance. Passionate about **compliance with AI safety** in sensitive operational environments.",
 
   /* Small floating labels around your photo (up to 3) */
-  badges: ["NHS Wales", "🛡️ ISO 27001 Lead Auditor", "🤖 ISO 42001 Lead Implementer"],
+  badges: ["TOGAF EA Practitioner", "🛡️ ISO 27001 Lead Auditor", "🤖 ISO 42001 Lead Implementer"],
 
   /* Words that scroll across the strip below the top section */
   ticker: ["Security Design", "Assurance", "Cloud Transition", "Supply Chain Security", "AI Safety", "ISO 27001", "ISO 42001", "CAF", "ORAN & 5G"],
@@ -45,6 +45,9 @@ window.PROFILE = {
   aboutLead: "Security & Assurance professional with over **4 years** of experience in IT infrastructure operations and governance.",
   about: [
     "Skilled in leading security initiatives that address AI, emerging threats and ensure safe implementation and use of technologies onsite and cloud. Passionate about compliance with AI safety in sensitive operational environments.",
+    "My work focuses on security by design and cyber assurance, ensuring that healthcare systems are securely designed, assessed, commissioned, and operated throughout their lifecycle. I lead and support cyber assurance activities across new and existing services, covering risk assessment, secure architecture, requirements definition, supplier engagement, and post-deployment assurance, to enable safe and resilient digital healthcare delivery.",
+    "I act as a trusted security advisor to internal teams, project stakeholders, and third-party suppliers, defining clear security expectations, shaping procurement requirements, and ensuring controls are embedded early and effectively. I also scope and commission security testing, translating technical findings into actionable risk-based decisions and working closely with service owners to drive effective remediation.",
+    "Alongside delivery, I contribute to long-term security strategy, aligning cyber capabilities with evolving threats, regulatory expectations, and the needs of patients, clinicians, and the wider NHS ecosystem—because in healthcare, **cybersecurity is fundamentally about protecting people**.",
   ],
 
   /* Big numbers that count up */
@@ -70,18 +73,25 @@ window.PROFILE = {
         "Created a process of security **assessment lifecycle** for all the systems, solutions and toolkits separating the commercial procured off the shelf products and internal developed systems. This defined the boundaries of collecting the information before deployment to help the operational resilience team with a case in a box information to directly proceed to pentest the systems for security resilience improving **productivity by 40%**.",
         "Actively supporting the development of **custom AI agents** for investigating and responding to events and security incidents, for *network monitoring* & *event management* and *asset security* with risk-based assessments, improving overall network **security posture by 20%**.",
         "As a core member serving in the cybersecurity community at DHCW, a platform dedicated to providing insights on risks and shaping best practices for cybersecurity, AI tools integration and more.",
+        "Acting as a point of contact for specialist security knowledge regarding each of these services.",
+        "Working on any necessary Cyber aspects of new projects and services; including the analysis, risk assessment, requirements definition design, configuration and post installation review.",
+        "Defining the security requirements to be used within national and local procurements.",
+        "Meeting with potential bidders to define the authorities expectations and objectives.",
+        "Engagement and close working with 3rd party suppliers, to ensure that requirements are understood and incorporated during the design and commissioning stage.",
       ],
     },
     {
       title: "Cyber Security Engineer",
       organisation: "AMRC – University of Sheffield",
-      when: "November 2022 – October 2025 · Blackburn, UK",
+      when: "November 2022 – October 2025 · Samlesbury, UK",
       points: [
         "Under innovation grants, I deployed and tested 5G networks, for a significant project under the UK's DSIT-funded initiative. It focused on the secure implementation of **Open Radio Access Network (ORAN)** technologies across cloud and on-premises infrastructures across multiple sites to lay a foundation for **secure time-sensitive AI, AR/VR and Robotics applications**.",
         "Organised multiple events and presented workshops on various topics of **cybersecurity, AI,** sustainability and **Quantum Computing**, supporting local councils' initiatives for talent development in schools and colleges.",
         "Conducted external assessments and internal audits aligned with **DEF-STAN 05-138, ISO 27001** and **ISO 42001,** providing evidence of compliance and minimising exposure to external emerging threats. Implemented process improvements, reducing manual compliance and security checks by **45%**.",
         "Built *Elastic stack* based AI monitoring analysis tools to identify hidden threats, deactivate dormant accounts, and detect unauthorised data exfiltration through anomalous outbound traffic, within the secure enterprise private network environment.",
         "As part of the continual efforts for employees well-being and safety, I trained as a **first aider,** was the sole female **fire marshal** in the R&D centre.",
+        "Evaluated new theories and techniques to address manufacturing industry problems.",
+        "Investigated manufacturing software solutions and automations to analyze security requirements.",
       ],
     },
     {
@@ -92,6 +102,7 @@ window.PROFILE = {
         "Organised **cyber range designs** for training globally, and judged some hackathon events.",
         "Supervised 120+ students on Web & App development, impacting learning outcomes.",
         "Taught over 2500 classes for international students and collaborated with teachers to make it **multilingual**.",
+        "Organized and judged a Hackathon event, mentoring 10+ teachers to promote innovation in education.",
       ],
     },
   ],
@@ -105,6 +116,7 @@ window.PROFILE = {
 
   /* ---------- Skills & tools ---------- */
   skills: [
+    { icon: "⭐", title: "Top Skills", items: ["Information Security", "Network Security", "Full-Stack Development"] },
     { icon: "📋", title: "Compliance, Governance Frameworks", items: ["NIST", "ITIL", "ISO 27001", "ISO 42001", "DEF STAN 05-138"] },
     { icon: "🛡️", title: "Cybersecurity operations", items: ["Patch management", "Threat detection", "Incident response", "Risk assessments", "Mitigation strategies"] },
     { icon: "🔍", title: "Vulnerability Management & Tools", items: ["Nessus", "Qualys", "OpenVAS", "Splunk", "Wireshark", "Burp Suite", "Nmap", "Metasploit"] },
@@ -117,15 +129,21 @@ window.PROFILE = {
     {
       degree: "MSc in Cyber Security, Distinction",
       school: "University of Derby",
-      when: "2021 – 2022 · UK",
+      when: "September 2021 – October 2022 · UK",
       points: [
         "Modules: **IoT (1st)**, Auditing principles (Distinction), Digital forensics (1st)",
         "Dissertation: **Designed and tested a framework for Forensic Analysis on IoT devices like a Smart Watch (Distinction)**",
       ],
     },
     {
+      degree: "Pre masters, Cybersecurity",
+      school: "Kings Cornerstone International College",
+      when: "January 2020 – August 2020",
+      points: [],
+    },
+    {
       degree: "BSc in Computational Sciences, Distinction",
-      school: "IADC-A, Bangalore",
+      school: "Indian Academy Group of Institutions (IADC-A), Bangalore",
       when: "2016 – 2019 · India",
       points: [
         "Modules: **Electronics (Distinction)**, Mathematics (1st) & Computer Science (Distinction)",
@@ -141,6 +159,10 @@ window.PROFILE = {
     { icon: "🛡️", name: "ISO 27001 Lead Auditor", issuer: "BSI" },
     { icon: "🏭", name: "Cybersecurity for Safe, Reliable, Secure Industrial Control Systems (ICS)", issuer: "Fortinet" },
     { icon: "⚙️", name: "ITIL V4 Foundation", issuer: "PeopleCert" },
+    { icon: "📘", name: "ISO/IEC 27001:2022. Information Security Management System", issuer: "" },
+    { icon: "🔐", name: "ISC2 Systems Security Certified Practitioner (Prep)", issuer: "ISC2" },
+    { icon: "🔎", name: "Digital Forensics Concepts", issuer: "" },
+    { icon: "🌐", name: "Introduction to Computer Networking - 2 Hour Crash Course", issuer: "" },
   ],
 
   /* Certifications you are working towards (shown under "Working towards").

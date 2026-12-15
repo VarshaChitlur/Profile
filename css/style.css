@@ -428,7 +428,7 @@ body.has-custom-bg::after {
 .hero-loc { color: var(--muted); font-size: .95rem; margin-top: -.4em; }
 .tl-card ul li { line-height: 1.6; }
 .skills-grid .skill-wide { grid-column: 1 / -1; }
-.edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.edu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
 .edu { padding: 28px 30px; }
 .edu h3 { font-size: 1.3rem; margin: .35em 0 .15em; }
 .edu ul { margin: 0; padding-left: 1.1em; color: var(--muted); }
