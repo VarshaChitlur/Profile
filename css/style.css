@@ -224,6 +224,11 @@ body::before { /* soft aurora */
 .hl { color: var(--accent); }
 .about-text p:not(.lead) { color: var(--muted); font-size: 1.06rem; }
 .about-text em { color: var(--text); }
+.about-points { list-style: none; padding: 0; margin: 18px 0; display: grid; gap: 10px; }
+.about-points li { position: relative; padding-left: 22px; color: var(--muted); font-size: 1.02rem; line-height: 1.6; }
+.about-points li::before { content: ""; position: absolute; left: 4px; top: .7em; width: 7px; height: 7px; border-radius: 50%; background: linear-gradient(135deg, var(--accent, #0d9488), var(--accent-2, #6366f1)); }
+.about-points strong { color: var(--text); }
+.about-text p.about-close { color: var(--text); font-style: italic; }
 .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .stat {
   padding: 26px 22px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border);

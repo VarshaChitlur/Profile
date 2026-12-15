@@ -42,13 +42,22 @@ window.PROFILE = {
   ticker: ["Security Design", "Assurance", "Cloud Transition", "Supply Chain Security", "AI Safety", "ISO 27001", "ISO 42001", "CAF", "ORAN & 5G"],
 
   /* ---------- About ---------- */
-  aboutLead: "Security & Assurance professional with over **4 years** of experience in IT infrastructure operations and governance.",
+  aboutLead: "Security & Assurance professional with over **4 years** of experience in IT infrastructure operations, security governance and cyber assurance.",
+  /* Short paragraphs shown under the headline */
   about: [
-    "Skilled in leading security initiatives that address AI, emerging threats and ensure safe implementation and use of technologies onsite and cloud. Passionate about compliance with AI safety in sensitive operational environments.",
-    "My work focuses on security by design and cyber assurance, ensuring that healthcare systems are securely designed, assessed, commissioned, and operated throughout their lifecycle. I lead and support cyber assurance activities across new and existing services, covering risk assessment, secure architecture, requirements definition, supplier engagement, and post-deployment assurance, to enable safe and resilient digital healthcare delivery.",
-    "I act as a trusted security advisor to internal teams, project stakeholders, and third-party suppliers, defining clear security expectations, shaping procurement requirements, and ensuring controls are embedded early and effectively. I also scope and commission security testing, translating technical findings into actionable risk-based decisions and working closely with service owners to drive effective remediation.",
-    "Alongside delivery, I contribute to long-term security strategy, aligning cyber capabilities with evolving threats, regulatory expectations, and the needs of patients, clinicians, and the wider NHS ecosystem—because in healthcare, **cybersecurity is fundamentally about protecting people**.",
+    "Currently serving as Security Specialist (Design) at Digital Health and Care Wales (DHCW), ensuring that healthcare systems are securely designed, assessed, commissioned and operated throughout their lifecycle.",
   ],
+  /* Bullet points shown after the paragraphs (one line each; remove any you don't want) */
+  aboutPoints: [
+    "**Security by design:** risk assessment, secure architecture, requirements definition and post-deployment assurance for new and existing services.",
+    "**AI security and safety:** leading initiatives that address AI and emerging threats, ensuring the safe implementation and use of technologies on-premises and in the cloud.",
+    "**Supplier and procurement assurance:** defining security requirements for national and local procurements and assessing third-party suppliers before contract award.",
+    "**Security testing and remediation:** scoping and commissioning security testing, translating technical findings into risk-based decisions and supporting service owners with remediation.",
+    "**Trusted advisor:** providing specialist security guidance to internal teams, project stakeholders and third-party suppliers.",
+    "**Security strategy:** aligning cyber capabilities with evolving threats, regulatory expectations and the needs of patients, clinicians and the wider NHS.",
+  ],
+  /* Closing line under the bullet points (leave "" to hide) */
+  aboutClose: "In healthcare, **cybersecurity is fundamentally about protecting people**.",
 
   /* Big numbers that count up */
   stats: [

@@ -59,12 +59,14 @@
   }
 
   /* About */
-  if (P.aboutLead || list(P.about).length || list(P.stats).length) {
+  if (P.aboutLead || list(P.about).length || list(P.aboutPoints).length || list(P.stats).length) {
     html += add('about', 'About', 'About me', `
       <div class="about-grid">
         <div class="about-text reveal">
           ${P.aboutLead ? `<p class="lead">${fmt(P.aboutLead).replace(/<strong>/g, '<strong class="hl">')}</p>` : ''}
           ${list(P.about).map(p => `<p>${fmt(p)}</p>`).join('')}
+          ${list(P.aboutPoints).length ? `<ul class="about-points">${list(P.aboutPoints).map(p => `<li>${fmt(p)}</li>`).join('')}</ul>` : ''}
+          ${P.aboutClose ? `<p class="about-close">${fmt(P.aboutClose)}</p>` : ''}
         </div>
         <div class="stats">
           ${list(P.stats).map(s => `<div class="stat reveal"><span class="stat-num" data-count="${+s.number || 0}" data-suffix="${esc(s.suffix)}">${+s.number || 0}${esc(s.suffix)}</span><span class="stat-label">${fmt(s.label)}</span></div>`).join('')}
