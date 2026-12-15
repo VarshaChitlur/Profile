@@ -33,28 +33,37 @@ window.PROFILE = {
   currentOrganisation: "DHCW – NHS Wales",
 
   /* Short text under your name */
-  intro: "Security & Assurance professional with over 4 years of experience in IT infrastructure operations and governance. Passionate about **compliance with AI safety** in sensitive operational environments.",
+  intro: "Security and assurance professional with over 4 years of experience in security design, governance and cyber assurance, with a focus on **secure and responsible AI** in healthcare and other critical environments.",
 
   /* Small floating labels around your photo (up to 3) */
-  badges: ["TOGAF EA Practitioner", "🛡️ ISO 27001 Lead Auditor", "🤖 ISO 42001 Lead Implementer"],
+  badges: ["TOGAF EA Practitioner", "ISO 27001 Lead Auditor", "ISO 42001 Lead Implementer"],
 
   /* Words that scroll across the strip below the top section */
   ticker: ["Security Design", "Assurance", "Cloud Transition", "Supply Chain Security", "AI Safety", "ISO 27001", "ISO 42001", "CAF", "ORAN & 5G"],
 
   /* ---------- About ---------- */
-  aboutLead: "Security & Assurance professional with over **4 years** of experience in IT infrastructure operations and governance.",
+  aboutLead: "Security and assurance professional with over **4 years** of experience in IT infrastructure operations, security governance and cyber assurance. Passionate about building for the communities that need it most, and interested in volunteering with mission-driven organisations.",
+  /* Short paragraphs shown under the headline */
   about: [
-    "Skilled in leading security initiatives that address AI, emerging threats and ensure safe implementation and use of technologies onsite and cloud. Passionate about compliance with AI safety in sensitive operational environments.",
-    "My work focuses on security by design and cyber assurance, ensuring that healthcare systems are securely designed, assessed, commissioned, and operated throughout their lifecycle. I lead and support cyber assurance activities across new and existing services, covering risk assessment, secure architecture, requirements definition, supplier engagement, and post-deployment assurance, to enable safe and resilient digital healthcare delivery.",
-    "I act as a trusted security advisor to internal teams, project stakeholders, and third-party suppliers, defining clear security expectations, shaping procurement requirements, and ensuring controls are embedded early and effectively. I also scope and commission security testing, translating technical findings into actionable risk-based decisions and working closely with service owners to drive effective remediation.",
-    "Alongside delivery, I contribute to long-term security strategy, aligning cyber capabilities with evolving threats, regulatory expectations, and the needs of patients, clinicians, and the wider NHS ecosystem—because in healthcare, **cybersecurity is fundamentally about protecting people**.",
+    "Security Specialist (Design) at Digital Health and Care Wales (DHCW), ensuring that healthcare systems are securely designed, assessed, commissioned and operated throughout their lifecycle.",
   ],
+  /* Bullet points shown after the paragraphs (one line each; remove any you don't want) */
+  aboutPoints: [
+    "**Security by design:** risk assessment, secure architecture, requirements definition and post-deployment assurance for new and existing services.",
+    "**AI security and safety:** leading initiatives that address AI and emerging threats, ensuring the safe implementation and use of technologies on-premises and in the cloud.",
+    "**Supplier and procurement assurance:** defining security requirements for national and local procurements and assessing third-party suppliers before contract award.",
+    "**Security testing and remediation:** scoping and commissioning security testing, translating technical findings into risk-based decisions and supporting service owners with remediation.",
+    "**Trusted advisor:** providing specialist security guidance to internal teams, project stakeholders and third-party suppliers.",
+    "**Security strategy:** aligning cyber capabilities with evolving threats, regulatory expectations and the needs of patients, clinicians and the wider NHS.",
+  ],
+  /* Closing line under the bullet points (leave "" to hide) */
+  aboutClose: "In healthcare, **cybersecurity is fundamentally about protecting people**.",
 
   /* Big numbers that count up */
   stats: [
     { number: 50, suffix: "+", label: "services in the Cloud Transition Program" },
-    { number: 1000, suffix: "+", label: "servers onto Azure and GCP" },
-    { number: 10, suffix: "+", label: "hackathons, won 3+" },
+    { number: 1000, suffix: "+", label: "servers migrating to Azure and GCP" },
+    { number: 10, suffix: "+", label: "hackathons entered, 3+ won" },
     { number: 2500, suffix: "+", label: "classes taught to international students" },
   ],
 
@@ -65,38 +74,27 @@ window.PROFILE = {
       organisation: "DHCW – NHS Wales",
       when: "October 2025 – present · Cardiff, UK",
       points: [
-        "Currently chair as a **security lead** for 2 **assurance groups** within the NHS for all national systems. All aspects of the security design, review, assurance, commissioning are covered to support various digital services within Wales both in English & Welsh.",
-        "Conducting security assessment for all the services migrating from on-prem to cloud as part of Cloud Transition Program within Wales. Includes **50+ services** across **1000+ servers** onto Azure and GCP to provide resilient digital services for health and care delivery.",
-        "As part of supply chain security within DHCW by **assessing security impact assessments** before the contract is signed to ensure the supplier meets the industry defined standards using *3rd party risk management platform*. This allows DHCW to gather real time information on supply chain vulnerabilities to help mitigate emerging security threats & risks.",
-        "Currently building different versions of **security assessment toolkits** for cloud and AI based solutions to standardise how the security risks are measured, and managed across NHS and its **supply chain**.",
-        "Completed various Welsh government training on cyber resiliency leadership, and worked on internal groups for **mapping CAF** requirements with assessment to support all **7 Health Boards** within the NHS. Also nominated as a point of contact for the cyber resilience unit within NHS Wales for all assurance assessments.",
-        "Created a process of security **assessment lifecycle** for all the systems, solutions and toolkits separating the commercial procured off the shelf products and internal developed systems. This defined the boundaries of collecting the information before deployment to help the operational resilience team with a case in a box information to directly proceed to pentest the systems for security resilience improving **productivity by 40%**.",
-        "Actively supporting the development of **custom AI agents** for investigating and responding to events and security incidents, for *network monitoring* & *event management* and *asset security* with risk-based assessments, improving overall network **security posture by 20%**.",
-        "As a core member serving in the cybersecurity community at DHCW, a platform dedicated to providing insights on risks and shaping best practices for cybersecurity, AI tools integration and more.",
-        "Acting as a point of contact for specialist security knowledge regarding each of these services.",
-        "Working on any necessary Cyber aspects of new projects and services; including the analysis, risk assessment, requirements definition design, configuration and post installation review.",
-        "Defining the security requirements to be used within national and local procurements.",
-        "Meeting with potential bidders to define the authorities expectations and objectives.",
-        "Engagement and close working with 3rd party suppliers, to ensure that requirements are understood and incorporated during the design and commissioning stage.",
+        "Lead the security review and approval of national digital health services across Wales, chairing **2 NHS assurance groups**.",
+        "Help move **50+ services** safely to the cloud as part of a national transformation programme.",
+        "Check that suppliers meet security standards before contracts are signed, and set clear security requirements for new purchases.",
+        "Create practical guides and tools that make security checks simpler and more consistent, improving team productivity.",
+        "Act as a trusted security advisor to project teams, suppliers and all **7 Health Boards** in Wales.",
       ],
     },
     {
       title: "Cyber Security Engineer",
       organisation: "AMRC – University of Sheffield",
-      when: "November 2022 – October 2025 · Samlesbury, UK",
+      when: "November 2022 – October 2025 · Blackburn, UK",
       points: [
-        "Under innovation grants, I deployed and tested 5G networks, for a significant project under the UK's DSIT-funded initiative. It focused on the secure implementation of **Open Radio Access Network (ORAN)** technologies across cloud and on-premises infrastructures across multiple sites to lay a foundation for **secure time-sensitive AI, AR/VR and Robotics applications**.",
-        "Organised multiple events and presented workshops on various topics of **cybersecurity, AI,** sustainability and **Quantum Computing**, supporting local councils' initiatives for talent development in schools and colleges.",
-        "Conducted external assessments and internal audits aligned with **DEF-STAN 05-138, ISO 27001** and **ISO 42001,** providing evidence of compliance and minimising exposure to external emerging threats. Implemented process improvements, reducing manual compliance and security checks by **45%**.",
-        "Built *Elastic stack* based AI monitoring analysis tools to identify hidden threats, deactivate dormant accounts, and detect unauthorised data exfiltration through anomalous outbound traffic, within the secure enterprise private network environment.",
-        "As part of the continual efforts for employees well-being and safety, I trained as a **first aider,** was the sole female **fire marshal** in the R&D centre.",
-        "Evaluated new theories and techniques to address manufacturing industry problems.",
-        "Investigated manufacturing software solutions and automations to analyze security requirements.",
+        "Helped build and secure next-generation 5G networks for a government-funded research programme.",
+        "Developed monitoring tools to spot unusual activity and protect sensitive data.",
+        "Ran workshops on cyber security, AI and emerging technology for schools, colleges and local councils.",
+        "Trained first aider and fire marshal, supporting staff wellbeing and safety.",
       ],
     },
     {
       title: "Mentor & Educator",
-      organisation: "Whitehat Education Technology Pvt LTD",
+      organisation: "Whitehat Education Technology Pvt Ltd",
       when: "April 2020 – September 2021 · Mumbai, India",
       points: [
         "Organised **cyber range designs** for training globally, and judged some hackathon events.",
@@ -107,22 +105,51 @@ window.PROFILE = {
     },
   ],
 
-  /* ---------- Projects ----------
+  /* ---------- Highlights (projects) ----------
    * Empty list = section hidden. Each project looks like:
    * { event: "", date: "", title: "", summary: "", points: [""], tags: [""],
-   *   link: "https://…", picture: "agents" | "mood" | "" }            */
+   *   github: "https://github.com/…", link: "https://…", picture: "agents" | "mood" | "" }
+   * Leave github "" to show "GitHub repository coming soon".            */
   projectsIntro: "",
-  projects: [],
+  projects: [
+    { event: "🏆 Hackathon winner", title: "AssemblyAI Hackathon", summary: "", points: [], tags: [],
+      github: "" /* paste the GitHub repo link here, e.g. "https://github.com/VarshaChitlur/repo-name" */, link: "", picture: "" },
+    { event: "🏆 Game jam winner", title: "Unity: Clinical Game Jam", summary: "", points: [], tags: [],
+      github: "" /* paste the GitHub repo link here */, link: "", picture: "" },
+  ],
+
+  /* ---------- AI builds ----------
+   * Apps you are building with AI. Empty list = section hidden.
+   * status: "In progress" | "Prototype" | "Live"
+   * Leave github or demo "" to show "coming soon"; leave aiNote "" to hide it.
+   * { name: "", status: "In progress", summary: "", tools: [""], points: [""],
+   *   aiNote: "", github: "https://github.com/…", demo: "https://…" }       */
+  buildsIntro: "Apps I'm designing and building with AI, with security and responsible AI built in from the start.",
+  builds: [
+    {
+      name: "Assura GRC Platform",
+      status: "In progress",
+      summary: "A governance, risk and compliance (GRC) platform.",
+      tools: [],
+      points: [],
+      aiNote: "",
+      github: "",
+      demo: "",
+    },
+  ],
 
   /* ---------- Skills & tools ---------- */
-  skills: [
-    { icon: "⭐", title: "Top Skills", items: ["Information Security", "Network Security", "Full-Stack Development"] },
-    { icon: "📋", title: "Compliance, Governance Frameworks", items: ["NIST", "ITIL", "ISO 27001", "ISO 42001", "DEF STAN 05-138"] },
-    { icon: "🛡️", title: "Cybersecurity operations", items: ["Patch management", "Threat detection", "Incident response", "Risk assessments", "Mitigation strategies"] },
-    { icon: "🔍", title: "Vulnerability Management & Tools", items: ["Nessus", "Qualys", "OpenVAS", "Splunk", "Wireshark", "Burp Suite", "Nmap", "Metasploit"] },
-    { icon: "☁️", title: "Cloud & Network Infrastructure", items: ["AWS", "Azure", "Cisco", "Juniper", "FS", "Linux", "Windows", "TCP/IP", "VPNs", "DNS"] },
-    { icon: "⚙️", title: "Programming", items: ["Python", "C/C++", "C#", "HTML", "CSS", "JavaScript", "PHP"] },
-  ],
+  /* Section removed from the site. To bring it back, replace [] with the list below.
+     [
+     { icon: "⭐", title: "Core skills", items: ["Information Security", "Network Security", "Full-Stack Development"] },
+     { icon: "📋", title: "Governance and compliance", items: ["NIST", "ITIL", "ISO 27001", "ISO 42001", "DEF STAN 05-138"] },
+     { icon: "🛡️", title: "Security operations", items: ["Patch management", "Threat detection", "Incident response", "Risk assessments", "Mitigation strategies"] },
+     { icon: "🔍", title: "Vulnerability management tools", items: ["Nessus", "Qualys", "OpenVAS", "Splunk", "Wireshark", "Burp Suite", "Nmap", "Metasploit"] },
+     { icon: "☁️", title: "Cloud and network infrastructure", items: ["AWS", "Azure", "Cisco", "Juniper", "FS", "Linux", "Windows", "TCP/IP", "VPNs", "DNS"] },
+     { icon: "⚙️", title: "Programming", items: ["Python", "C/C++", "C#", "HTML", "CSS", "JavaScript", "PHP"] },
+     ]                                                                          */
+  skills: [],
+
 
   /* ---------- Education ---------- */
   education: [
@@ -131,14 +158,14 @@ window.PROFILE = {
       school: "University of Derby",
       when: "September 2021 – October 2022 · UK",
       points: [
-        "Modules: **IoT (1st)**, Auditing principles (Distinction), Digital forensics (1st)",
-        "Dissertation: **Designed and tested a framework for Forensic Analysis on IoT devices like a Smart Watch (Distinction)**",
+        "Key modules: IoT (First), Auditing Principles (Distinction), Digital Forensics (First)",
+        "Dissertation (Distinction): designed and tested a forensic analysis framework for IoT devices such as smartwatches",
       ],
     },
     {
-      degree: "Pre masters, Cybersecurity",
+      degree: "Pre-Master's in Cyber Security",
       school: "Kings Cornerstone International College",
-      when: "January 2020 – August 2020",
+      when: "January 2020 – August 2020 · UK",
       points: [],
     },
     {
@@ -146,8 +173,8 @@ window.PROFILE = {
       school: "Indian Academy Group of Institutions (IADC-A), Bangalore",
       when: "2016 – 2019 · India",
       points: [
-        "Modules: **Electronics (Distinction)**, Mathematics (1st) & Computer Science (Distinction)",
-        "**Microcontroller-based voting machine, digital complaint management system for a startup**",
+        "Key modules: Electronics (Distinction), Mathematics (First), Computer Science (Distinction)",
+        "Projects: microcontroller-based voting machine; digital complaint management system for a start-up",
       ],
     },
   ],
@@ -157,18 +184,18 @@ window.PROFILE = {
     { icon: "🏅", name: "TOGAF Enterprise Architect Practitioner", issuer: "The Open Group" },
     { icon: "🤖", name: "ISO 42001 Lead Implementer", issuer: "BSI" },
     { icon: "🛡️", name: "ISO 27001 Lead Auditor", issuer: "BSI" },
-    { icon: "🏭", name: "Cybersecurity for Safe, Reliable, Secure Industrial Control Systems (ICS)", issuer: "Fortinet" },
+    { icon: "🏭", name: "Cybersecurity for Industrial Control Systems (ICS)", issuer: "Fortinet" },
     { icon: "⚙️", name: "ITIL V4 Foundation", issuer: "PeopleCert" },
-    { icon: "📘", name: "ISO/IEC 27001:2022. Information Security Management System", issuer: "" },
-    { icon: "🔐", name: "ISC2 Systems Security Certified Practitioner (Prep)", issuer: "ISC2" },
+    { icon: "📘", name: "ISO/IEC 27001:2022 Information Security Management Systems", issuer: "" },
+    { icon: "🔐", name: "Systems Security Certified Practitioner (SSCP) Preparation", issuer: "ISC2" },
     { icon: "🔎", name: "Digital Forensics Concepts", issuer: "" },
-    { icon: "🌐", name: "Introduction to Computer Networking - 2 Hour Crash Course", issuer: "" },
+    { icon: "🌐", name: "Introduction to Computer Networking", issuer: "" },
   ],
 
   /* Certifications you are working towards (shown under "Working towards").
      Move an item up to certifications when you complete it. */
   workingTowards: [
-    { icon: "💻", name: "Claude Code 101 · Building with Claude API", issuer: "" },
+    { icon: "💻", name: "Claude Code 101 and Building with the Claude API", issuer: "" },
     { icon: "🔐", name: "CompTIA SecAI+", issuer: "CompTIA" },
   ],
 
@@ -179,11 +206,11 @@ window.PROFILE = {
 
   /* ---------- Beyond work ---------- */
   extracurricular: [
-    "Competed in 10+ hackathons across cyber, gaming, law, tech. Won 3+, Mentored 2+ events.",
-    "Class Representative – Led campus tours of (15+) and facilitated cohort integration to Uni.",
-    "National Cadet Corps – Contingent leader for 20+ camps",
-    "NGO Volunteer – Assisted in multiple events and fundraising",
-    "Carnatic (Indian Classical Music) singer – Performed in multiple shows",
+    "Competed in 10+ hackathons across cyber security, gaming, law and technology; won 3+ and mentored at 2+ events.",
+    "Class Representative: led 15+ campus tours and supported new students joining the university.",
+    "National Cadet Corps: contingent leader for 20+ camps.",
+    "NGO volunteer: supported events and fundraising.",
+    "Carnatic (Indian classical) vocalist: performed in multiple concerts.",
   ],
 
   /* level is the word shown; percent is how full the bar is */
@@ -197,5 +224,5 @@ window.PROFILE = {
 
   /* ---------- Contact ---------- */
   contactTitle: "Get in touch",
-  contactNote: "London, UK · References Available on Request",
+  contactNote: "London, UK · References available on request",
 };

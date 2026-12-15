@@ -59,12 +59,14 @@
   }
 
   /* About */
-  if (P.aboutLead || list(P.about).length || list(P.stats).length) {
+  if (P.aboutLead || list(P.about).length || list(P.aboutPoints).length || list(P.stats).length) {
     html += add('about', 'About', 'About me', `
       <div class="about-grid">
         <div class="about-text reveal">
           ${P.aboutLead ? `<p class="lead">${fmt(P.aboutLead).replace(/<strong>/g, '<strong class="hl">')}</p>` : ''}
           ${list(P.about).map(p => `<p>${fmt(p)}</p>`).join('')}
+          ${list(P.aboutPoints).length ? `<ul class="about-points">${list(P.aboutPoints).map(p => `<li>${fmt(p)}</li>`).join('')}</ul>` : ''}
+          ${P.aboutClose ? `<p class="about-close">${fmt(P.aboutClose)}</p>` : ''}
         </div>
         <div class="stats">
           ${list(P.stats).map(s => `<div class="stat reveal"><span class="stat-num" data-count="${+s.number || 0}" data-suffix="${esc(s.suffix)}">${+s.number || 0}${esc(s.suffix)}</span><span class="stat-label">${fmt(s.label)}</span></div>`).join('')}
@@ -95,13 +97,13 @@
     ? `<div class="project-visual v-emed" aria-hidden="true"><div class="agent a1">Triage</div><div class="agent a2">Coach</div><div class="agent a3">Scribe</div><div class="agent hub">Orchestrator</div><svg class="links" viewBox="0 0 300 180" preserveAspectRatio="none"><path d="M150 95 L60 40 M150 95 L240 40 M150 95 L150 160"/></svg></div>`
     : pic === 'mood'
       ? `<div class="project-visual v-mind" aria-hidden="true"><div class="wave w1"></div><div class="wave w2"></div><div class="wave w3"></div><div class="mood">${[40, 55, 35, 70, 62, 80, 74].map(h => `<span style="--h:${h}%"></span>`).join('')}</div></div>`
-      : `<div class="project-visual v-emed" aria-hidden="true"></div>`;
+      : '';
   if (list(P.projects).length) {
-    html += add('projects', 'Projects', 'Hackathon projects', `
+    html += add('projects', 'Highlights', 'Highlights', `
       ${P.projectsIntro ? `<p class="section-intro reveal">${fmt(P.projectsIntro)}</p>` : ''}
       <div class="projects">
         ${list(P.projects).map(p => `
-        <article class="project card reveal border-beam">
+        <article class="project card reveal border-beam${p.picture ? '' : ' compact'}">
           ${visual(p.picture)}
           <div class="project-body">
             <div class="project-meta">${p.event ? `<span class="pill">${esc(p.event)}</span>` : ''}${p.date ? `<span class="pill pill-soft">${esc(p.date)}</span>` : ''}</div>
@@ -109,7 +111,32 @@
             ${p.summary ? `<p>${fmt(p.summary)}</p>` : ''}
             ${list(p.points).length ? `<ul class="feature-list">${list(p.points).map(x => `<li>${fmt(x)}</li>`).join('')}</ul>` : ''}
             <div class="tags">${list(p.tags).map(t => `<span>${esc(t)}</span>`).join('')}</div>
-            ${url(p.link) ? `<a class="project-link" href="${url(p.link)}" target="_blank" rel="noopener">View project ↗</a>` : ''}
+            <div class="project-links">
+              ${url(p.github) ? `<a class="project-link" href="${url(p.github)}" target="_blank" rel="noopener">GitHub repository ↗</a>` : ('github' in p ? `<span class="project-link pending">GitHub repository coming soon</span>` : '')}
+              ${url(p.link) ? `<a class="project-link" href="${url(p.link)}" target="_blank" rel="noopener">View project ↗</a>` : ''}
+            </div>
+          </div>
+        </article>`).join('')}
+      </div>`);
+  }
+
+  /* AI builds */
+  if (list(P.builds).length) {
+    const soon = t => `<span class="project-link pending">${t} coming soon</span>`;
+    html += add('builds', 'AI builds', 'AI builds', `
+      ${P.buildsIntro ? `<p class="section-intro reveal">${fmt(P.buildsIntro)}</p>` : ''}
+      <div class="builds">
+        ${list(P.builds).map(b => `
+        <article class="build card reveal border-beam">
+          <div class="project-meta">${b.status ? `<span class="pill status-${esc(String(b.status).toLowerCase().replace(/\s+/g, '-'))}">${esc(b.status)}</span>` : ''}</div>
+          <h3>${esc(b.name)}</h3>
+          ${b.summary ? `<p class="build-summary">${fmt(b.summary)}</p>` : ''}
+          ${list(b.points).length ? `<ul class="feature-list">${list(b.points).map(x => `<li>${fmt(x)}</li>`).join('')}</ul>` : ''}
+          ${list(b.tools).length ? `<div class="build-label">Built with</div><div class="tags">${list(b.tools).map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
+          ${b.aiNote ? `<p class="build-note"><strong>Responsible AI:</strong> ${fmt(b.aiNote)}</p>` : ''}
+          <div class="project-links">
+            ${url(b.github) ? `<a class="project-link" href="${url(b.github)}" target="_blank" rel="noopener">GitHub repository ↗</a>` : soon('GitHub repository')}
+            ${url(b.demo) ? `<a class="project-link" href="${url(b.demo)}" target="_blank" rel="noopener">Live demo ↗</a>` : soon('Live demo')}
           </div>
         </article>`).join('')}
       </div>`);
