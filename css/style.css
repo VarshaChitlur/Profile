@@ -261,6 +261,10 @@ body::before { /* soft aurora */
 .project { display: grid; grid-template-columns: 1fr 1.25fr; overflow: hidden; transform-style: preserve-3d; }
 .project:nth-child(even) { grid-template-columns: 1.25fr 1fr; }
 .project:nth-child(even) .project-visual { order: 2; }
+.projects:has(.project.compact) { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
+.project.compact, .project.compact:nth-child(even) { grid-template-columns: 1fr; }
+.project.compact .project-body { padding: 26px 28px; }
+.project.compact .project-body h3 { font-size: 1.35rem; margin: 0; }
 .project-body { padding: 34px 36px; }
 .project-body h3 { font-size: 1.6rem; }
 .project-body > p { color: var(--muted); }

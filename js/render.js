@@ -97,13 +97,13 @@
     ? `<div class="project-visual v-emed" aria-hidden="true"><div class="agent a1">Triage</div><div class="agent a2">Coach</div><div class="agent a3">Scribe</div><div class="agent hub">Orchestrator</div><svg class="links" viewBox="0 0 300 180" preserveAspectRatio="none"><path d="M150 95 L60 40 M150 95 L240 40 M150 95 L150 160"/></svg></div>`
     : pic === 'mood'
       ? `<div class="project-visual v-mind" aria-hidden="true"><div class="wave w1"></div><div class="wave w2"></div><div class="wave w3"></div><div class="mood">${[40, 55, 35, 70, 62, 80, 74].map(h => `<span style="--h:${h}%"></span>`).join('')}</div></div>`
-      : `<div class="project-visual v-emed" aria-hidden="true"></div>`;
+      : '';
   if (list(P.projects).length) {
-    html += add('projects', 'Projects', 'Hackathon projects', `
+    html += add('projects', 'Projects', 'Current projects', `
       ${P.projectsIntro ? `<p class="section-intro reveal">${fmt(P.projectsIntro)}</p>` : ''}
       <div class="projects">
         ${list(P.projects).map(p => `
-        <article class="project card reveal border-beam">
+        <article class="project card reveal border-beam${p.picture ? '' : ' compact'}">
           ${visual(p.picture)}
           <div class="project-body">
             <div class="project-meta">${p.event ? `<span class="pill">${esc(p.event)}</span>` : ''}${p.date ? `<span class="pill pill-soft">${esc(p.date)}</span>` : ''}</div>
