@@ -119,6 +119,26 @@ window.PROFILE = {
       github: "" /* paste the GitHub repo link here */, link: "", picture: "" },
   ],
 
+  /* ---------- AI builds ----------
+   * Apps you are building with AI. Empty list = section hidden.
+   * status: "In progress" | "Prototype" | "Live"
+   * Leave github or demo "" to show "coming soon"; leave aiNote "" to hide it.
+   * { name: "", status: "In progress", summary: "", tools: [""], points: [""],
+   *   aiNote: "", github: "https://github.com/…", demo: "https://…" }       */
+  buildsIntro: "Apps I'm designing and building with AI, with security and responsible AI built in from the start.",
+  builds: [
+    {
+      name: "Assura GRC Platform",
+      status: "In progress",
+      summary: "A governance, risk and compliance (GRC) platform.",
+      tools: [],
+      points: [],
+      aiNote: "",
+      github: "",
+      demo: "",
+    },
+  ],
+
   /* ---------- Skills & tools ---------- */
   skills: [
     { icon: "⭐", title: "Core skills", items: ["Information Security", "Network Security", "Full-Stack Development"] },

@@ -120,6 +120,28 @@
       </div>`);
   }
 
+  /* AI builds */
+  if (list(P.builds).length) {
+    const soon = t => `<span class="project-link pending">${t} coming soon</span>`;
+    html += add('builds', 'AI builds', 'AI builds', `
+      ${P.buildsIntro ? `<p class="section-intro reveal">${fmt(P.buildsIntro)}</p>` : ''}
+      <div class="builds">
+        ${list(P.builds).map(b => `
+        <article class="build card reveal border-beam">
+          <div class="project-meta">${b.status ? `<span class="pill status-${esc(String(b.status).toLowerCase().replace(/\s+/g, '-'))}">${esc(b.status)}</span>` : ''}</div>
+          <h3>${esc(b.name)}</h3>
+          ${b.summary ? `<p class="build-summary">${fmt(b.summary)}</p>` : ''}
+          ${list(b.points).length ? `<ul class="feature-list">${list(b.points).map(x => `<li>${fmt(x)}</li>`).join('')}</ul>` : ''}
+          ${list(b.tools).length ? `<div class="build-label">Built with</div><div class="tags">${list(b.tools).map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
+          ${b.aiNote ? `<p class="build-note"><strong>Responsible AI:</strong> ${fmt(b.aiNote)}</p>` : ''}
+          <div class="project-links">
+            ${url(b.github) ? `<a class="project-link" href="${url(b.github)}" target="_blank" rel="noopener">GitHub repository ↗</a>` : soon('GitHub repository')}
+            ${url(b.demo) ? `<a class="project-link" href="${url(b.demo)}" target="_blank" rel="noopener">Live demo ↗</a>` : soon('Live demo')}
+          </div>
+        </article>`).join('')}
+      </div>`);
+  }
+
   /* Skills */
   if (list(P.skills).length) {
     const odd = list(P.skills).length % 2 === 1;
