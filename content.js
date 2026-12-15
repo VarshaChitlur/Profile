@@ -166,7 +166,11 @@ window.PROFILE = {
       degree: "Pre-Master's in Cyber Security",
       school: "Kings Cornerstone International College",
       when: "January 2020 – August 2020 · UK",
-      points: [],
+      points: [
+        "Bridge course preparing international students for postgraduate study in the UK.",
+        "Learnt UK approaches to independent study, academic writing and exam preparation.",
+        "Learnt to make effective use of the digital resources available to students.",
+      ],
     },
     {
       degree: "BSc in Computational Sciences, Distinction",
