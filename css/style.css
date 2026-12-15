@@ -469,3 +469,5 @@ body.has-custom-bg::after {
 .goals-grid.single .cert-list { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 960px) { .goals-grid.single .cert-list { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .goals-grid.single .cert-list { grid-template-columns: 1fr; } }
+
+.hero-org { color: var(--muted); }

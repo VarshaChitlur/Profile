@@ -35,7 +35,7 @@
         <span class="line"><span class="word">${esc(P.firstName)}</span></span>
         <span class="line"><span class="word gradient">${esc(P.lastName)}</span></span>
       </h1>
-      <p class="hero-role hero-anim"><span id="typed" aria-live="polite">${esc(list(P.roles)[0] || '')}</span><span class="caret" aria-hidden="true"></span></p>
+      <p class="hero-role hero-anim"><span id="typed" aria-live="polite">${esc(list(P.roles)[0] || '')}</span>${list(P.roles).length > 1 ? '<span class="caret" aria-hidden="true"></span>' : ''}${P.currentOrganisation ? `<span class="hero-org"> @ ${esc(P.currentOrganisation)}</span>` : ''}</p>
       <p class="hero-sub hero-anim">${fmt(P.intro)}</p>
       ${P.location ? `<p class="hero-loc hero-anim">📍 ${esc(P.location)}</p>` : ''}
       <div class="hero-cta hero-anim">
@@ -203,4 +203,5 @@
 
   /* Name in footer and tab title */
   document.getElementById('footer-name').textContent = `${P.firstName} ${P.lastName}`;
+  if (list(P.roles)[0]) document.title = `${P.firstName} ${P.lastName} · ${list(P.roles)[0]}`;
 })();

@@ -25,14 +25,12 @@ window.PROFILE = {
   linkedinLabel: "linkedin.com/in/vchitlur",
   email: "varshaschitlur1997@gmail.com",
 
-  /* Job titles that type out one after another under your name */
+  /* Your current job title, shown under your name.
+     Add more titles to this list to make them type out one after another. */
   roles: [
     "Security Specialist (Design)",
-    "Security & Assurance",
-    "Cyber Security Engineer",
-    "ISO 27001 Lead Auditor",
-    "ISO 42001 Lead Implementer",
   ],
+  currentOrganisation: "DHCW – NHS Wales",
 
   /* Short text under your name */
   intro: "Security & Assurance professional with over 4 years of experience in IT infrastructure operations and governance. Passionate about **compliance with AI safety** in sensitive operational environments.",
