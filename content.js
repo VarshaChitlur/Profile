@@ -228,5 +228,9 @@ window.PROFILE = {
 
   /* ---------- Contact ---------- */
   contactTitle: "Get in touch",
+  /* Footer "Last updated" date. Leave "" to use the date the site was last published,
+     or type a date like "15 December 2026". */
+  lastUpdated: "",
+
   contactNote: "London, UK · References available on request",
 };

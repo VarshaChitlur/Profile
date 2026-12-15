@@ -233,5 +233,14 @@
 
   /* Name in footer and tab title */
   document.getElementById('footer-name').textContent = `${P.firstName} ${P.lastName}`;
+
+  /* Last updated: uses P.lastUpdated if set, otherwise the date the site was last published */
+  const upd = document.getElementById('last-updated');
+  if (upd) {
+    const d = P.lastUpdated ? new Date(P.lastUpdated) : new Date(document.lastModified);
+    const ok = !isNaN(d);
+    upd.textContent = ok ? d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : String(P.lastUpdated || '');
+    if (ok) upd.setAttribute('datetime', d.toISOString().slice(0, 10));
+  }
   if (list(P.roles)[0]) document.title = `${P.firstName} ${P.lastName} · ${list(P.roles)[0]}`;
 })();
