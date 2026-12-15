@@ -99,7 +99,7 @@
       ? `<div class="project-visual v-mind" aria-hidden="true"><div class="wave w1"></div><div class="wave w2"></div><div class="wave w3"></div><div class="mood">${[40, 55, 35, 70, 62, 80, 74].map(h => `<span style="--h:${h}%"></span>`).join('')}</div></div>`
       : '';
   if (list(P.projects).length) {
-    html += add('projects', 'Projects', 'Current projects', `
+    html += add('projects', 'Highlights', 'Highlights', `
       ${P.projectsIntro ? `<p class="section-intro reveal">${fmt(P.projectsIntro)}</p>` : ''}
       <div class="projects">
         ${list(P.projects).map(p => `

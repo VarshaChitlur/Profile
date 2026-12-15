@@ -106,7 +106,7 @@ window.PROFILE = {
     },
   ],
 
-  /* ---------- Projects ----------
+  /* ---------- Highlights (projects) ----------
    * Empty list = section hidden. Each project looks like:
    * { event: "", date: "", title: "", summary: "", points: [""], tags: [""],
    *   github: "https://github.com/…", link: "https://…", picture: "agents" | "mood" | "" }
