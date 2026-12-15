@@ -36,7 +36,7 @@ window.PROFILE = {
   intro: "Security & Assurance professional with over 4 years of experience in IT infrastructure operations and governance. Passionate about **compliance with AI safety** in sensitive operational environments.",
 
   /* Small floating labels around your photo (up to 3) */
-  badges: ["NHS Wales", "🛡️ ISO 27001 Lead Auditor", "🤖 ISO 42001 Lead Implementer"],
+  badges: ["TOGAF EA Practitioner", "🛡️ ISO 27001 Lead Auditor", "🤖 ISO 42001 Lead Implementer"],
 
   /* Words that scroll across the strip below the top section */
   ticker: ["Security Design", "Assurance", "Cloud Transition", "Supply Chain Security", "AI Safety", "ISO 27001", "ISO 42001", "CAF", "ORAN & 5G"],
